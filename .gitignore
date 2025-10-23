@@ -1,0 +1,19 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#virtual environment
+.venv/
+.env
+
+#vscode settings
+.vscode/
+
+#streamlit cache
+.streamlit/
+
+#OS generated files
+.DS_Store
+Thumns.db
